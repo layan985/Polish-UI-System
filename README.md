@@ -1,5 +1,7 @@
 # Polish UI System
 
+> **Earlier software/UI project.** My current work is focused on applied economics, causal inference, AI and labor markets, research software, and reproducible data infrastructure. See [MarketMind](https://github.com/layan985/marketmind), the [MENA Open Data & Evidence Lab](https://github.com/layan985/mena-open-evidence-lab), and the [Econometrics Notebook Library](https://github.com/layan985/econometrics-notebook-library). — **Layan Oraidi** (also appearing in some award/academic records as **Layan Aloreidi**)
+
 A clean, reusable UI component system built with Next.js, TypeScript, and CSS Modules. Designed for dashboards and SaaS products.
 
 ## What This Is
